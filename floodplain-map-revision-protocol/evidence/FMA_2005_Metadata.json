@@ -1,0 +1,109 @@
+{
+  "display_title": "Automated Process for the National Flood Insurance Program (NFIP) Map Revisions",
+  "proceedings_title": "A Proposed Automated Process for the National Flood Insurance Program (NFIP) Map Revisions",
+  "proceedings_record_type": "Technical session program entry and abstract",
+  "authors": [
+    {
+      "name": "Adnan A. Saad",
+      "credentials": [
+        "PhD",
+        "P.E."
+      ],
+      "affiliation": "SAAD Consultants",
+      "affiliation_in_abstract": "SAAD Consultants, PC"
+    },
+    {
+      "name": "Abdul A. Ahmed",
+      "affiliation": "Arizona State University"
+    }
+  ],
+  "event": {
+    "name_as_announced": "2005 Conference of the Floodplain Management Association",
+    "name_in_proceedings": "2005 Annual Conference of the Floodplain Management Association",
+    "organizer": "Floodplain Management Association",
+    "theme": "Flood Risk Management: Structural and Non-Structural Solutions. How Much Is Enough?",
+    "start_date": "2005-09-06",
+    "end_date": "2005-09-09",
+    "venue": "Hyatt Regency at Capitol Park",
+    "city": "Sacramento",
+    "region": "California",
+    "country": "USA"
+  },
+  "scheduled_session": {
+    "name": "Innovative Mapping Methods, Data and Applications",
+    "date": "2005-09-08",
+    "session_start_local": "07:45",
+    "session_end_local": "10:15",
+    "time_zone": "America/Los_Angeles",
+    "room": "Capitol View Room, 15th Floor",
+    "chair": "Johanna Fenton",
+    "program_page": 7,
+    "abstract_page": 16
+  },
+  "sources": {
+    "conference_call": {
+      "filename": "FMA_2005_Call_for_Presentations (1).pdf",
+      "description": "Original FMA call for presentations",
+      "pages": [
+        1
+      ],
+      "size_bytes": 68566,
+      "sha256": "6161f8746d088dec0214c4a825ee3f9e4e5647958a182bf3a69e894759fbdc65",
+      "url": "FMA_2005_Call_for_Presentations%20%281%29.pdf"
+    },
+    "conference_proceedings": {
+      "filename": "2005Conf_Proceedings.pdf",
+      "description": "Final FMA conference program with abstracts",
+      "pages": [
+        1,
+        4,
+        7,
+        16
+      ],
+      "size_bytes": 4320365,
+      "sha256": "37f9abae5a9c785cb3847f66fab577cbde844b168c3e4398a43acab27e4136cc",
+      "url": "2005Conf_Proceedings.pdf"
+    },
+    "preliminary_program": {
+      "filename": "2005Conf_Program.pdf",
+      "description": "FMA preliminary program",
+      "pages": [
+        1,
+        6,
+        7
+      ],
+      "size_bytes": 264415,
+      "sha256": "6e480d5054f2fcacd4b189f15f0ef000a7e0e752da3b21c3ce602798c607e57a",
+      "url": "2005Conf_Program.pdf"
+    },
+    "additional_proceedings_copy": {
+      "filename": "2005Conf_Proceedings(1).pdf",
+      "description": "Additional supplied copy of the final program and proceedings",
+      "pages": [
+        1,
+        4,
+        7,
+        16
+      ],
+      "size_bytes": 4320365,
+      "sha256": "37f9abae5a9c785cb3847f66fab577cbde844b168c3e4398a43acab27e4136cc",
+      "url": "2005Conf_Proceedings%281%29.pdf",
+      "identical_to": "2005Conf_Proceedings.pdf"
+    }
+  },
+  "preliminary_session": {
+    "name": "GIS Applications in Hydrologic Analysis and Mapping",
+    "date": "2005-09-09",
+    "session_start_local": "10:30",
+    "session_end_local": "12:00",
+    "time_zone": "America/Los_Angeles",
+    "day_heading_page": 6,
+    "program_page": 7
+  },
+  "schedule_source": "Final program, p. 7",
+  "corrected_paper": {
+    "pdf": "../UC1965_Final_Updated_Version.pdf",
+    "word": "../UC1965_Final_Updated_Version.docx",
+    "latex_source": "../UC1965_Final_Updated_Version_LaTeX.zip"
+  }
+}
