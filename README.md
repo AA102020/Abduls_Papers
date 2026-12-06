@@ -15,3 +15,12 @@ The final program scheduled the work in the September 8 technical session *Innov
 - [LaTeX source and figures](floodplain-map-revision-protocol/UC1965_Final_Updated_Version_LaTeX.zip)
 - [Conference evidence and source PDFs](floodplain-map-revision-protocol/evidence/FMA_2005_Evidence.md)
 - [Conference metadata](floodplain-map-revision-protocol/evidence/FMA_2005_Metadata.json)
+
+## Precipitation Trends in Arizona and Groundwater-Level Variability in the Phoenix Area
+
+Abdul R. A. Ahmed and Robert Balling
+
+A version of this paper was presented at the 2006 ESRI International User Conference in San Diego, California.
+
+- [PDF](arizona-precipitation-and-groundwater/Arizona_Precipitation_and_Groundwater_Revised.pdf)
+- [Editable Word document](arizona-precipitation-and-groundwater/Arizona_Precipitation_and_Groundwater_Revised.docx)
