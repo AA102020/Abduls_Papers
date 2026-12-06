@@ -10,6 +10,7 @@ Adnan A. Saad, PhD, P.E. (SAAD Consultants) and Abdul A. Ahmed (Arizona State Un
 
 The final program scheduled the work in the September 8 technical session *Innovative Mapping Methods, Data and Applications* (p. 7). The proceedings print the abstract on p. 16.
 
+- [Paper folder](floodplain-map-revision-protocol/)
 - [PDF](floodplain-map-revision-protocol/UC1965_Final_Updated_Version.pdf)
 - [Editable Word document](floodplain-map-revision-protocol/UC1965_Final_Updated_Version.docx)
 - [LaTeX source and figures](floodplain-map-revision-protocol/UC1965_Final_Updated_Version_LaTeX.zip)
@@ -22,5 +23,6 @@ Abdul R. A. Ahmed and Robert Balling
 
 A version of this paper was presented at the 2006 ESRI International User Conference in San Diego, California.
 
+- [Paper folder](arizona-precipitation-and-groundwater/)
 - [PDF](arizona-precipitation-and-groundwater/Arizona_Precipitation_and_Groundwater_Revised.pdf)
 - [Editable Word document](arizona-precipitation-and-groundwater/Arizona_Precipitation_and_Groundwater_Revised.docx)
