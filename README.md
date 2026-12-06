@@ -4,7 +4,7 @@
 
 Abdul A. Ahmed III and Adnan A. Saad
 
-Final updated version of the paper presented at the 2005 Floodplain Management Association Annual Conference in Sacramento, California.
+2005 Floodplain Management Association Annual Conference, Sacramento, California, September 2005.
 
 - [PDF](floodplain-map-revision-protocol/UC1965_Final_Updated_Version.pdf)
 - [Editable Word document](floodplain-map-revision-protocol/UC1965_Final_Updated_Version.docx)
