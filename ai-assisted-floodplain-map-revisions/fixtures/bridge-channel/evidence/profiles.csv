@@ -1,0 +1,10 @@
+section,condition,run_id,event,flow_cfs,datum,unit,water_surface
+XS-U,effective_fis,FIS-EFF,base_flood,2500,NAVD88,ft,103.00
+XS-U,pre_project,P-01,base_flood,2500,NAVD88,ft,103.03
+XS-U,proposed,P-02,base_flood,2500,NAVD88,ft,103.06
+XS-B,effective_fis,FIS-EFF,base_flood,2500,NAVD88,ft,101.40
+XS-B,pre_project,P-01,base_flood,2500,NAVD88,ft,101.42
+XS-B,proposed,P-02,base_flood,2500,NAVD88,ft,101.60
+XS-D,effective_fis,FIS-EFF,base_flood,2500,NAVD88,ft,100.20
+XS-D,pre_project,P-01,base_flood,2500,NAVD88,ft,100.25
+XS-D,proposed,P-02,base_flood,2500,NAVD88,ft,100.29

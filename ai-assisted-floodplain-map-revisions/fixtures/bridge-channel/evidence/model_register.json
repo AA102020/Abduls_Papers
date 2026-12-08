@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "native_files_included": false,
+  "plans": {
+    "FIS-EFF": "Effective FIS profile",
+    "D-01": "Duplicate effective reference",
+    "P-01": "Pre-project base flood",
+    "P-02": "Proposed base flood",
+    "P-04": "Post-project base flood",
+    "FW-02": "Earlier design floodway",
+    "FW-03": "Proposed floodway",
+    "FW-04": "As-built floodway"
+  }
+}

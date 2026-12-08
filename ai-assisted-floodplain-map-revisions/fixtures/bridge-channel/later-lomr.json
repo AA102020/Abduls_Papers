@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "case_id": "SYN-BC-001",
+  "submission_id": "LOMR-01",
+  "request_type": "LOMR",
+  "as_of": "2026-11-15",
+  "flooding_source": "Example River",
+  "reach": "Demonstration Reach",
+  "community": "Example Borough",
+  "effective_panel": "SYN0001A",
+  "facts_file": "reviewer_facts_as_built.json",
+  "comparison_sections": {
+    "XS-U": "upstream limit",
+    "XS-B": "bridge",
+    "XS-D": "downstream limit"
+  },
+  "declared_floodway_run": {
+    "layer": "revised_floodway",
+    "run_id": "FW-04",
+    "evidence_id": "E-REPORT"
+  },
+  "actions": [
+    {
+      "case_id": "SYN-BC-001",
+      "kind": "CLOMR",
+      "issue_date": "2026-07-01",
+      "verified": true,
+      "evidence_id": "E-CLOMR"
+    },
+    {
+      "case_id": "SYN-BC-001",
+      "kind": "LOMR",
+      "issue_date": "2026-10-30",
+      "effective_date": "2026-12-01",
+      "verified": true,
+      "evidence_id": "E-LOMR"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E-CASE",
+      "role": "case_narrative",
+      "path": "evidence/bridge_channel_packet.pdf",
+      "locator": "Project and flooding source",
+      "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276",
+      "page": 1
+    },
+    {
+      "id": "E-F3C",
+      "role": "form_3_c",
+      "path": "evidence/bridge_channel_packet.pdf",
+      "locator": "Form 3 Section C exercise record",
+      "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276",
+      "page": 4
+    },
+    {
+      "id": "E-DESIGN",
+      "role": "design_plans",
+      "path": "evidence/bridge_channel_packet.pdf",
+      "locator": "Design plans and cross-section references",
+      "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276",
+      "page": 5
+    },
+    {
+      "id": "E-BASELINE",
+      "role": "effective_mapping",
+      "path": "evidence/bridge_channel_packet.pdf",
+      "locator": "Effective map and FIS profile references",
+      "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276",
+      "page": 5
+    },
+    {
+      "id": "E-FEE",
+      "role": "fee_or_exemption",
+      "path": "evidence/bridge_channel_packet.pdf",
+      "locator": "Fee or exemption record",
+      "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276",
+      "page": 7
+    },
+    {
+      "id": "E-ALT",
+      "role": "alternatives",
+      "path": "evidence/bridge_channel_packet.pdf",
+      "locator": "Alternatives record",
+      "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276",
+      "page": 7
+    },
+    {
+      "id": "E-NOTICE-IND",
+      "role": "individual_legal_notice",
+      "path": "evidence/bridge_channel_packet.pdf",
+      "locator": "Individual notice register",
+      "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276",
+      "page": 7
+    },
+    {
+      "id": "E-NOTICE-COM",
+      "role": "community_floodway_notice",
+      "path": "evidence/bridge_channel_packet.pdf",
+      "locator": "Community floodway notice",
+      "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276",
+      "page": 7
+    },
+    {
+      "id": "E-NOSTR",
+      "role": "no_structure_certification_record",
+      "path": "evidence/bridge_channel_packet.pdf",
+      "locator": "Mock structure certification record",
+      "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276",
+      "page": 7
+    },
+    {
+      "id": "E-GPKG",
+      "role": "floodway_geopackage",
+      "path": "evidence/bridge_channel.gpkg",
+      "locator": "Layer revised_floodway",
+      "sha256": "791ef9f7c45421a6a8f54699b17d8328df7ed7bcd074c97f61952d18609b505f"
+    },
+    {
+      "id": "E-MODELS",
+      "role": "model_register",
+      "path": "evidence/model_register.json",
+      "locator": "Declared model plans",
+      "sha256": "b68e57b5308d5d6e0b299c23163fe61667168355b98cdf8d973b9b8567bb96d8"
+    },
+    {
+      "id": "E-F3B",
+      "role": "form_3_b",
+      "path": "evidence/control_supplement.pdf",
+      "locator": "Form 3 Section B exercise record",
+      "sha256": "b7e94d38c050c6b4810f7e998b9311a6a561af41d80b888dd8da404d76fc429a",
+      "page": 1
+    },
+    {
+      "id": "E-F3F",
+      "role": "form_3_f",
+      "path": "evidence/control_supplement.pdf",
+      "locator": "Form 3 Section F exercise record",
+      "sha256": "b7e94d38c050c6b4810f7e998b9311a6a561af41d80b888dd8da404d76fc429a",
+      "page": 2
+    },
+    {
+      "id": "E-CLOMR",
+      "role": "clomr_mock_letter",
+      "path": "evidence/mock_later_lomr.pdf",
+      "locator": "Mock conditional letter",
+      "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693",
+      "page": 1
+    },
+    {
+      "id": "E-ORD",
+      "role": "ordinance_evidence",
+      "path": "evidence/mock_later_lomr.pdf",
+      "locator": "Simulated ordinance evidence and transmittal",
+      "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693",
+      "page": 2
+    },
+    {
+      "id": "E-F1",
+      "role": "form_1",
+      "path": "evidence/mock_later_lomr.pdf",
+      "locator": "Post-project Form 1 exercise record",
+      "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693",
+      "page": 3
+    },
+    {
+      "id": "E-F2",
+      "role": "form_2",
+      "path": "evidence/mock_later_lomr.pdf",
+      "locator": "Post-project Form 2 exercise record",
+      "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693",
+      "page": 3
+    },
+    {
+      "id": "E-ASB",
+      "role": "as_built_certifications",
+      "path": "evidence/mock_later_lomr.pdf",
+      "locator": "Mock as-built record",
+      "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693",
+      "page": 3
+    },
+    {
+      "id": "E-REPORT",
+      "role": "hydraulic_report",
+      "path": "evidence/mock_later_lomr.pdf",
+      "locator": "As-built map provenance declaration",
+      "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693",
+      "page": 3
+    },
+    {
+      "id": "E-PROFILES",
+      "role": "profile_table",
+      "path": "evidence/profiles_as_built.csv",
+      "locator": "Matched post-project exercise profiles",
+      "sha256": "202ff4e4327c0a5265f97b3186c30ec030a0d4716c375d0b0df28e1eb5f4b7f6"
+    },
+    {
+      "id": "E-MAP",
+      "role": "map_metadata",
+      "path": "evidence/map_manifest_as_built.json",
+      "locator": "run_id for revised_floodway",
+      "sha256": "95511fd047f2b31753cc800eb3ca37420e9d5f09052230b7ef50e20990590192"
+    },
+    {
+      "id": "E-LOMR",
+      "role": "lomr_mock_letter",
+      "path": "evidence/mock_later_lomr.pdf",
+      "locator": "Mock final letter and effective date",
+      "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693",
+      "page": 4
+    }
+  ],
+  "predecessor": "CLOMR-02-CONTROL"
+}

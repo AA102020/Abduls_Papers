@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "ruleset_id": "MT2-BRIDGE-CHANNEL-V0.1",
+  "facts": {
+    "bridge_replacement": "The project replaces a previously modeled bridge",
+    "channelization": "The project includes channelization",
+    "water_surface_elevations_revised": "The proposal changes modeled water-surface elevations",
+    "hydraulics_only": "The relevant change is hydraulic, with matching base-flood discharge",
+    "bfe_change_requested": "The request changes base flood elevations",
+    "floodway_change_requested": "The request revises the regulatory floodway",
+    "adopted_floodway_encroachment": "The project encroaches on the adopted regulatory floodway",
+    "bfe_increase_in_community": "The case evidence identifies a modeled BFE increase in the community",
+    "channel_sediment_affects_hydraulics": "Sediment affects the channel hydraulics",
+    "bridge_sediment_affects_hydraulics": "Sediment affects the crossing hydraulics",
+    "state_has_floodway_jurisdiction": "The State has the relevant floodway jurisdiction",
+    "other_community_impacted": "Another community is affected by the proposed action",
+    "project_completed": "The project is complete",
+    "prior_conditional_approval_verified": "The linked synthetic conditional approval is verified for the exercise"
+  },
+  "sources": {
+    "checklist": {
+      "title": "FEMA MT-2 instructions and submittal checklist",
+      "locator": "Instructions pp. 2, 6–7",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_rm-mt-2-forms-instructions.pdf#page=2"
+    },
+    "form1": {
+      "title": "FEMA MT-2 Form 1",
+      "locator": "FF-206-FY-21-100, checklist p. 3",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_form-1_overview-and-concurrence-form_ff-206-fy-21-100.pdf#page=3"
+    },
+    "form2": {
+      "title": "FEMA MT-2 Form 2",
+      "locator": "FF-206-FY-21-101, riverine hydrology and hydraulics",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_form-2_riverine-hydrology-and-hydraulics_ff-206-fy-21-101.pdf"
+    },
+    "form3": {
+      "title": "FEMA MT-2 Form 3",
+      "locator": "FF-206-FY-21-102 (01/21), §§ B, C and F",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_form-3_riverine-structures-form_ff-206-fy-21-102.pdf#page=2"
+    },
+    "hydraulic": {
+      "title": "44 C.F.R. §§ 65.6(a)(2), 65.6(c)(2), 65.8",
+      "locator": "Revision tie-ins, hydraulic-only physical changes and conditional BFE review",
+      "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+    },
+    "floodway": {
+      "title": "44 C.F.R. § 65.7(b)",
+      "locator": "Floodway revision associated with a change to BFEs",
+      "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+    },
+    "conditional": {
+      "title": "44 C.F.R. § 65.12",
+      "locator": "Conditional encroachment, ordinance evidence and as-built certification",
+      "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+    },
+    "encroachment": {
+      "title": "44 C.F.R. § 60.3(d)(3)–(4)",
+      "locator": "Encroachment into an adopted regulatory floodway",
+      "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60/subpart-A/section-60.3"
+    },
+    "guide": {
+      "title": "FEMA MT-2 Requests, Guidance Document No. 106",
+      "locator": "November 2023, § 2.5 on hydraulic analysis, tie-ins and floodways",
+      "url": "https://www.fema.gov/sites/default/files/documents/fema_rm-mt-2_requests_guidance_nov_2023.pdf#page=23"
+    },
+    "internal": {
+      "title": "2005 FMA bridge-and-channel case and v0.1 review design",
+      "locator": "Updated manuscript § 8 and v0.1 technical design, hydraulic checks",
+      "url": "https://github.com/AA102020/Abduls_Papers/tree/main/floodplain-map-revision-protocol"
+    }
+  },
+  "rules": [
+    {
+      "id": "FORM-1",
+      "title": "Form 1 and case overview",
+      "authority": "FEMA form",
+      "when": {},
+      "requires": [
+        "form_1"
+      ],
+      "sources": [
+        "form1",
+        "checklist"
+      ],
+      "action": "Provide the Form 1 overview and concurrence record.",
+      "kind": "inventory"
+    },
+    {
+      "id": "FORM-2",
+      "title": "Form 2 riverine analysis",
+      "authority": "FEMA form",
+      "when": {
+        "water_surface_elevations_revised": true
+      },
+      "requires": [
+        "form_2"
+      ],
+      "sources": [
+        "form1",
+        "form2"
+      ],
+      "action": "Provide Form 2 for the revised water-surface analysis.",
+      "kind": "inventory"
+    },
+    {
+      "id": "FORM-3B",
+      "title": "Form 3 Section B for channelization",
+      "authority": "FEMA form",
+      "when": {
+        "channelization": true
+      },
+      "requires": [
+        "form_3_b"
+      ],
+      "sources": [
+        "form3"
+      ],
+      "action": "Provide Section B and link it to the channel design.",
+      "kind": "inventory"
+    },
+    {
+      "id": "FORM-3C",
+      "title": "Form 3 Section C for the bridge",
+      "authority": "FEMA form",
+      "when": {
+        "bridge_replacement": true
+      },
+      "requires": [
+        "form_3_c"
+      ],
+      "sources": [
+        "form3"
+      ],
+      "action": "Provide Section C and link it to the bridge design.",
+      "kind": "inventory"
+    },
+    {
+      "id": "FORM-3F",
+      "title": "Form 3 Section F for sediment transport",
+      "authority": "FEMA form",
+      "when": [
+        {
+          "channelization": true,
+          "channel_sediment_affects_hydraulics": true
+        },
+        {
+          "bridge_replacement": true,
+          "bridge_sediment_affects_hydraulics": true
+        }
+      ],
+      "requires": [
+        "form_3_f"
+      ],
+      "sources": [
+        "form3"
+      ],
+      "action": "Provide Section F and its supporting sediment analysis.",
+      "kind": "inventory"
+    },
+    {
+      "id": "SEDIMENT-EXPLANATION-B",
+      "title": "Explanation of the negative Section B sediment response",
+      "authority": "FEMA form",
+      "when": {
+        "channelization": true,
+        "channel_sediment_affects_hydraulics": false
+      },
+      "requires": [
+        "channel_sediment_explanation"
+      ],
+      "sources": [
+        "form3"
+      ],
+      "action": "Provide the explanation required by the applicable Section B or C response.",
+      "kind": "inventory"
+    },
+    {
+      "id": "SEDIMENT-EXPLANATION-C",
+      "title": "Explanation of the negative Section C sediment response",
+      "authority": "FEMA form",
+      "when": {
+        "bridge_replacement": true,
+        "bridge_sediment_affects_hydraulics": false
+      },
+      "requires": [
+        "bridge_sediment_explanation"
+      ],
+      "sources": [
+        "form3"
+      ],
+      "action": "Provide the explanation required by the applicable Section B or C response.",
+      "kind": "inventory"
+    },
+    {
+      "id": "HYDRAULIC-EVIDENCE",
+      "title": "Hydraulic analysis and effective baseline",
+      "authority": "Federal regulation",
+      "when": {
+        "hydraulics_only": true,
+        "bfe_change_requested": true
+      },
+      "requires": [
+        "hydraulic_report",
+        "profile_table",
+        "effective_mapping",
+        "design_plans"
+      ],
+      "sources": [
+        "hydraulic",
+        "guide"
+      ],
+      "action": "Supply the BFE analysis, applicable plans, effective mapping and matched profiles.",
+      "kind": "inventory"
+    },
+    {
+      "id": "FLOODWAY-EVIDENCE",
+      "title": "Floodway analysis and delineation",
+      "authority": "Federal regulation",
+      "when": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "requires": [
+        "hydraulic_report",
+        "floodway_geopackage",
+        "map_metadata",
+        "model_register"
+      ],
+      "sources": [
+        "floodway",
+        "guide"
+      ],
+      "action": "Supply the supporting floodway analysis and delineation and verify the related model inputs.",
+      "kind": "inventory"
+    },
+    {
+      "id": "FLOODWAY-PUBLIC-NOTICE",
+      "title": "Community floodway notice record",
+      "authority": "Federal regulation",
+      "when": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "requires": [
+        "community_floodway_notice"
+      ],
+      "sources": [
+        "floodway"
+      ],
+      "action": "Provide the community public notice or applicable notification statement.",
+      "kind": "inventory"
+    },
+    {
+      "id": "STATE-FLOODWAY",
+      "title": "State floodway notice and approval",
+      "authority": "Federal regulation",
+      "when": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true,
+        "state_has_floodway_jurisdiction": true
+      },
+      "requires": [
+        "state_notice",
+        "state_approval"
+      ],
+      "sources": [
+        "floodway"
+      ],
+      "action": "Provide the State notice and approval records.",
+      "kind": "inventory"
+    },
+    {
+      "id": "CLOMR-ENCROACHMENT",
+      "title": "Conditional encroachment application evidence",
+      "authority": "Federal regulation",
+      "when": {
+        "request_type": "CLOMR",
+        "adopted_floodway_encroachment": true,
+        "bfe_increase_in_community": true
+      },
+      "requires": [
+        "form_1",
+        "fee_or_exemption",
+        "alternatives",
+        "individual_legal_notice",
+        "no_structure_certification_record"
+      ],
+      "sources": [
+        "conditional",
+        "encroachment"
+      ],
+      "action": "Provide the missing conditional application record. Engineering and community review determine sufficiency.",
+      "kind": "inventory"
+    },
+    {
+      "id": "OTHER-COMMUNITY",
+      "title": "Concurrence of another affected community",
+      "authority": "Federal regulation",
+      "when": {
+        "request_type": "CLOMR",
+        "adopted_floodway_encroachment": true,
+        "bfe_increase_in_community": true,
+        "other_community_impacted": true
+      },
+      "requires": [
+        "other_community_concurrence"
+      ],
+      "sources": [
+        "conditional"
+      ],
+      "action": "Provide concurrence for the affected community.",
+      "kind": "inventory"
+    },
+    {
+      "id": "CLOMR-ORDINANCE",
+      "title": "Ordinance evidence before community approval",
+      "authority": "Federal regulation",
+      "when": {
+        "adopted_floodway_encroachment": true,
+        "prior_conditional_approval_verified": true
+      },
+      "requires": [
+        "ordinance_evidence"
+      ],
+      "sources": [
+        "conditional"
+      ],
+      "action": "Provide the ordinance adoption evidence and document when it was supplied to FEMA.",
+      "kind": "inventory"
+    },
+    {
+      "id": "AS-BUILT",
+      "title": "As-built certifications for the follow-up LOMR",
+      "authority": "Federal regulation",
+      "when": {
+        "request_type": "LOMR",
+        "project_completed": true,
+        "adopted_floodway_encroachment": true
+      },
+      "requires": [
+        "as_built_certifications"
+      ],
+      "sources": [
+        "conditional",
+        "hydraulic"
+      ],
+      "action": "Provide the as-built certification and linked post-project geometry.",
+      "kind": "inventory"
+    },
+    {
+      "id": "NATIVE-MODELS",
+      "title": "Native hydraulic model input and output files",
+      "authority": "Federal regulation",
+      "when": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "requires": [
+        "native_hydraulic_models"
+      ],
+      "sources": [
+        "floodway",
+        "guide"
+      ],
+      "action": "Obtain the applicable native model plans, inputs, and results for engineering review. The exercise tables and model register do not supply these files.",
+      "kind": "inventory"
+    },
+    {
+      "id": "QA-MAP-RUN",
+      "title": "Run named for the same revised floodway layer",
+      "authority": "Engineering QA",
+      "when": {
+        "floodway_change_requested": true
+      },
+      "requires": [],
+      "sources": [
+        "internal",
+        "guide"
+      ],
+      "action": "Reconcile the producing-run identifiers or provide a documented explanation for the layer.",
+      "kind": "map_run"
+    },
+    {
+      "id": "QA-PROFILES",
+      "title": "Matched base-flood water-surface differences",
+      "authority": "Engineering QA",
+      "when": {
+        "hydraulics_only": true,
+        "water_surface_elevations_revised": true
+      },
+      "requires": [],
+      "sources": [
+        "internal",
+        "guide"
+      ],
+      "action": "Resolve incompatible or absent profile metadata and rerun the affected comparison.",
+      "kind": "profiles"
+    }
+  ]
+}

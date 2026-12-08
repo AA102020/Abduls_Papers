@@ -1,0 +1,8 @@
+{
+  "dataset": "evidence/bridge_channel.gpkg",
+  "layer": "revised_floodway",
+  "run_id": "FW-04",
+  "terrain_id": "TERRAIN-SYN-01",
+  "horizontal_crs": "EPSG:26915",
+  "synthetic": true
+}

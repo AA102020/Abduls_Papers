@@ -39,3 +39,11 @@ An age-structured agent-based experiment in NetLogo on the concentration of pate
 - [ODD protocol](ancestral-compression/protocol/ODD_Protocol_V501.pdf)
 - [NetLogo V501 model](ancestral-compression/model/Ancestral_Compression_V501.nlogo)
 - [Complete research package](ancestral-compression/Ancestral_Compression_V501_Final.zip)
+
+## AI-Assisted Review of Floodplain Map Revisions
+
+Research prototype following the 2005 FMA paper. LOMR Pro AI v0.1 evaluates a synthetic MT-2 bridge-and-channel submission using versioned rules and source-linked evidence.
+
+- [Paper and prototype folder](ai-assisted-floodplain-map-revisions/)
+- [Technical design](ai-assisted-floodplain-map-revisions/design/LOMR_Pro_AI_V0_1_Technical_Design.docx)
+- [Generated findings](ai-assisted-floodplain-map-revisions/results/findings.md)

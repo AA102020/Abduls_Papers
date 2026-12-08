@@ -1,0 +1,86 @@
+{
+  "bridge_replacement": {
+    "value": true,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "channelization": {
+    "value": true,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "water_surface_elevations_revised": {
+    "value": true,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "hydraulics_only": {
+    "value": true,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "bfe_change_requested": {
+    "value": true,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "floodway_change_requested": {
+    "value": true,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "adopted_floodway_encroachment": {
+    "value": true,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "bfe_increase_in_community": {
+    "value": true,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "channel_sediment_affects_hydraulics": {
+    "value": true,
+    "evidence": [
+      "E-F3C"
+    ]
+  },
+  "bridge_sediment_affects_hydraulics": {
+    "value": true,
+    "evidence": [
+      "E-F3C"
+    ]
+  },
+  "state_has_floodway_jurisdiction": {
+    "value": false,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "other_community_impacted": {
+    "value": false,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "project_completed": {
+    "value": false,
+    "evidence": [
+      "E-CASE"
+    ]
+  },
+  "prior_conditional_approval_verified": {
+    "value": false,
+    "evidence": [
+      "E-CASE"
+    ]
+  }
+}

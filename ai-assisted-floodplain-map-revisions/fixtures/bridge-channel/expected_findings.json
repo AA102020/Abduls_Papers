@@ -1,0 +1,119 @@
+{
+  "fixture": "Section 8 bridge replacement and channel modification",
+  "basis": "Hand-specified test oracle for the synthetic package. Expected values were defined from the planned file inventory and explicit fixture differences.",
+  "cases": {
+    "manifest.json": {
+      "application_status": "clomr_requested",
+      "baseline_checklist": {
+        "FORM-1": [
+          "applies",
+          "located"
+        ],
+        "FORM-2": [
+          "applies",
+          "located"
+        ],
+        "FORM-3B": [
+          "applies",
+          "missing"
+        ],
+        "FORM-3C": [
+          "applies",
+          "located"
+        ],
+        "FORM-3F": [
+          "applies",
+          "missing"
+        ],
+        "FLOODWAY-PUBLIC-NOTICE": [
+          "applies",
+          "located"
+        ],
+        "STATE-FLOODWAY": [
+          "does_not_apply",
+          "unchecked"
+        ],
+        "CLOMR-ENCROACHMENT": [
+          "applies",
+          "located"
+        ],
+        "CLOMR-ORDINANCE": [
+          "does_not_apply",
+          "unchecked"
+        ],
+        "AS-BUILT": [
+          "does_not_apply",
+          "unchecked"
+        ],
+        "NATIVE-MODELS": [
+          "applies",
+          "missing"
+        ],
+        "QA-MAP-RUN": [
+          "applies",
+          "conflicting"
+        ],
+        "QA-PROFILES": [
+          "applies",
+          "located"
+        ]
+      },
+      "findings": {
+        "FORM-3B": "missing",
+        "FORM-3F": "missing",
+        "NATIVE-MODELS": "missing",
+        "QA-MAP-RUN": "conflicting"
+      },
+      "missing_roles": {
+        "FORM-3B": [
+          "form_3_b"
+        ],
+        "FORM-3F": [
+          "form_3_f"
+        ],
+        "NATIVE-MODELS": [
+          "native_hydraulic_models"
+        ]
+      },
+      "map_claims": {
+        "report": "FW-03",
+        "map": "FW-02"
+      },
+      "profile_differences_ft": {
+        "XS-U": {
+          "project_minus_pre": "0.03",
+          "project_minus_fis": "0.06"
+        },
+        "XS-B": {
+          "project_minus_pre": "0.18",
+          "project_minus_fis": "0.20"
+        },
+        "XS-D": {
+          "project_minus_pre": "0.04",
+          "project_minus_fis": "0.09"
+        }
+      }
+    },
+    "control.json": {
+      "application_status": "clomr_requested",
+      "findings": {
+        "NATIVE-MODELS": "missing"
+      },
+      "map_claims": {
+        "report": "FW-03",
+        "map": "FW-03"
+      }
+    },
+    "later-lomr.json": {
+      "application_status": "lomr_issued_scheduled",
+      "findings": {
+        "NATIVE-MODELS": "missing"
+      },
+      "expected_effective_date": "2026-12-01",
+      "map_claims": {
+        "report": "FW-04",
+        "map": "FW-04"
+      }
+    }
+  }
+}

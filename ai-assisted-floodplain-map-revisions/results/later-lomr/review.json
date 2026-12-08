@@ -1,0 +1,1272 @@
+{
+  "engine_version": "0.1.0",
+  "case": {
+    "case_id": "SYN-BC-001",
+    "submission_id": "LOMR-01",
+    "request_type": "LOMR",
+    "flooding_source": "Example River",
+    "reach": "Demonstration Reach",
+    "community": "Example Borough",
+    "effective_panel": "SYN0001A"
+  },
+  "snapshot_id": "815a01bae9f2b41630c226e78e4ba334d098a54824c808197904a39ba8f76e4f",
+  "ruleset": {
+    "id": "MT2-BRIDGE-CHANNEL-V0.1",
+    "sha256": "82c6da6a2be1aa67c96b7bee00ce32cd59c54e602e40ea905b58847f3f1591a3"
+  },
+  "synthetic": true,
+  "application": {
+    "status": "lomr_issued_scheduled",
+    "as_of": "2026-11-15",
+    "issue_date": "2026-10-30",
+    "effective_date": "2026-12-01",
+    "evidence": {
+      "id": "E-LOMR",
+      "role": "lomr_mock_letter",
+      "path": "evidence/mock_later_lomr.pdf",
+      "page": 4,
+      "locator": "Mock final letter and effective date",
+      "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+    },
+    "synthetic": true
+  },
+  "facts": {
+    "bridge_replacement": {
+      "value": true,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "channelization": {
+      "value": true,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "water_surface_elevations_revised": {
+      "value": true,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "hydraulics_only": {
+      "value": true,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "bfe_change_requested": {
+      "value": true,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "floodway_change_requested": {
+      "value": true,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "adopted_floodway_encroachment": {
+      "value": true,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "bfe_increase_in_community": {
+      "value": true,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "channel_sediment_affects_hydraulics": {
+      "value": true,
+      "evidence": [
+        "E-F3C"
+      ]
+    },
+    "bridge_sediment_affects_hydraulics": {
+      "value": true,
+      "evidence": [
+        "E-F3C"
+      ]
+    },
+    "state_has_floodway_jurisdiction": {
+      "value": false,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "other_community_impacted": {
+      "value": false,
+      "evidence": [
+        "E-CASE"
+      ]
+    },
+    "project_completed": {
+      "value": true,
+      "evidence": [
+        "E-ASB"
+      ]
+    },
+    "prior_conditional_approval_verified": {
+      "value": true,
+      "evidence": [
+        "E-CLOMR"
+      ]
+    }
+  },
+  "checklist": [
+    {
+      "id": "FORM-1",
+      "title": "Form 1 and case overview",
+      "authority_type": "FEMA form",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "FEMA MT-2 Form 1",
+          "locator": "FF-206-FY-21-100, checklist p. 3",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_form-1_overview-and-concurrence-form_ff-206-fy-21-100.pdf#page=3"
+        },
+        {
+          "title": "FEMA MT-2 instructions and submittal checklist",
+          "locator": "Instructions pp. 2, 6–7",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_rm-mt-2-forms-instructions.pdf#page=2"
+        }
+      ],
+      "required_facts": {},
+      "confirmed_facts": {},
+      "trigger_evidence": [],
+      "expected_roles": [
+        "form_1"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-F1",
+          "role": "form_1",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 3,
+          "locator": "Post-project Form 1 exercise record",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "FORM-2",
+      "title": "Form 2 riverine analysis",
+      "authority_type": "FEMA form",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "FEMA MT-2 Form 1",
+          "locator": "FF-206-FY-21-100, checklist p. 3",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_form-1_overview-and-concurrence-form_ff-206-fy-21-100.pdf#page=3"
+        },
+        {
+          "title": "FEMA MT-2 Form 2",
+          "locator": "FF-206-FY-21-101, riverine hydrology and hydraulics",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_form-2_riverine-hydrology-and-hydraulics_ff-206-fy-21-101.pdf"
+        }
+      ],
+      "required_facts": {
+        "water_surface_elevations_revised": true
+      },
+      "confirmed_facts": {
+        "water_surface_elevations_revised": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "form_2"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-F2",
+          "role": "form_2",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 3,
+          "locator": "Post-project Form 2 exercise record",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "FORM-3B",
+      "title": "Form 3 Section B for channelization",
+      "authority_type": "FEMA form",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "FEMA MT-2 Form 3",
+          "locator": "FF-206-FY-21-102 (01/21), §§ B, C and F",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_form-3_riverine-structures-form_ff-206-fy-21-102.pdf#page=2"
+        }
+      ],
+      "required_facts": {
+        "channelization": true
+      },
+      "confirmed_facts": {
+        "channelization": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "form_3_b"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-F3B",
+          "role": "form_3_b",
+          "path": "evidence/control_supplement.pdf",
+          "page": 1,
+          "locator": "Form 3 Section B exercise record",
+          "sha256": "b7e94d38c050c6b4810f7e998b9311a6a561af41d80b888dd8da404d76fc429a"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "FORM-3C",
+      "title": "Form 3 Section C for the bridge",
+      "authority_type": "FEMA form",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "FEMA MT-2 Form 3",
+          "locator": "FF-206-FY-21-102 (01/21), §§ B, C and F",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_form-3_riverine-structures-form_ff-206-fy-21-102.pdf#page=2"
+        }
+      ],
+      "required_facts": {
+        "bridge_replacement": true
+      },
+      "confirmed_facts": {
+        "bridge_replacement": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "form_3_c"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-F3C",
+          "role": "form_3_c",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 4,
+          "locator": "Form 3 Section C exercise record",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "FORM-3F",
+      "title": "Form 3 Section F for sediment transport",
+      "authority_type": "FEMA form",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "FEMA MT-2 Form 3",
+          "locator": "FF-206-FY-21-102 (01/21), §§ B, C and F",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_form-3_riverine-structures-form_ff-206-fy-21-102.pdf#page=2"
+        }
+      ],
+      "required_facts": [
+        {
+          "channelization": true,
+          "channel_sediment_affects_hydraulics": true
+        },
+        {
+          "bridge_replacement": true,
+          "bridge_sediment_affects_hydraulics": true
+        }
+      ],
+      "confirmed_facts": {
+        "channelization": true,
+        "channel_sediment_affects_hydraulics": true,
+        "bridge_replacement": true,
+        "bridge_sediment_affects_hydraulics": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        },
+        {
+          "id": "E-F3C",
+          "role": "form_3_c",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 4,
+          "locator": "Form 3 Section C exercise record",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "form_3_f"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-F3F",
+          "role": "form_3_f",
+          "path": "evidence/control_supplement.pdf",
+          "page": 2,
+          "locator": "Form 3 Section F exercise record",
+          "sha256": "b7e94d38c050c6b4810f7e998b9311a6a561af41d80b888dd8da404d76fc429a"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "SEDIMENT-EXPLANATION-B",
+      "title": "Explanation of the negative Section B sediment response",
+      "authority_type": "FEMA form",
+      "applicability": "does_not_apply",
+      "evidence_status": "unchecked",
+      "sources": [
+        {
+          "title": "FEMA MT-2 Form 3",
+          "locator": "FF-206-FY-21-102 (01/21), §§ B, C and F",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_form-3_riverine-structures-form_ff-206-fy-21-102.pdf#page=2"
+        }
+      ],
+      "required_facts": {
+        "channelization": true,
+        "channel_sediment_affects_hydraulics": false
+      },
+      "confirmed_facts": {
+        "channelization": true,
+        "channel_sediment_affects_hydraulics": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        },
+        {
+          "id": "E-F3C",
+          "role": "form_3_c",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 4,
+          "locator": "Form 3 Section C exercise record",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "channel_sediment_explanation"
+      ],
+      "missing_roles": [],
+      "evidence": [],
+      "note": "",
+      "next_action": ""
+    },
+    {
+      "id": "SEDIMENT-EXPLANATION-C",
+      "title": "Explanation of the negative Section C sediment response",
+      "authority_type": "FEMA form",
+      "applicability": "does_not_apply",
+      "evidence_status": "unchecked",
+      "sources": [
+        {
+          "title": "FEMA MT-2 Form 3",
+          "locator": "FF-206-FY-21-102 (01/21), §§ B, C and F",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_form-3_riverine-structures-form_ff-206-fy-21-102.pdf#page=2"
+        }
+      ],
+      "required_facts": {
+        "bridge_replacement": true,
+        "bridge_sediment_affects_hydraulics": false
+      },
+      "confirmed_facts": {
+        "bridge_replacement": true,
+        "bridge_sediment_affects_hydraulics": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        },
+        {
+          "id": "E-F3C",
+          "role": "form_3_c",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 4,
+          "locator": "Form 3 Section C exercise record",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "bridge_sediment_explanation"
+      ],
+      "missing_roles": [],
+      "evidence": [],
+      "note": "",
+      "next_action": ""
+    },
+    {
+      "id": "HYDRAULIC-EVIDENCE",
+      "title": "Hydraulic analysis and effective baseline",
+      "authority_type": "Federal regulation",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "44 C.F.R. §§ 65.6(a)(2), 65.6(c)(2), 65.8",
+          "locator": "Revision tie-ins, hydraulic-only physical changes and conditional BFE review",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        },
+        {
+          "title": "FEMA MT-2 Requests, Guidance Document No. 106",
+          "locator": "November 2023, § 2.5 on hydraulic analysis, tie-ins and floodways",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_rm-mt-2_requests_guidance_nov_2023.pdf#page=23"
+        }
+      ],
+      "required_facts": {
+        "hydraulics_only": true,
+        "bfe_change_requested": true
+      },
+      "confirmed_facts": {
+        "hydraulics_only": true,
+        "bfe_change_requested": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "hydraulic_report",
+        "profile_table",
+        "effective_mapping",
+        "design_plans"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-REPORT",
+          "role": "hydraulic_report",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 3,
+          "locator": "As-built map provenance declaration",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        },
+        {
+          "id": "E-PROFILES",
+          "role": "profile_table",
+          "path": "evidence/profiles_as_built.csv",
+          "page": null,
+          "locator": "Matched post-project exercise profiles",
+          "sha256": "202ff4e4327c0a5265f97b3186c30ec030a0d4716c375d0b0df28e1eb5f4b7f6"
+        },
+        {
+          "id": "E-BASELINE",
+          "role": "effective_mapping",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 5,
+          "locator": "Effective map and FIS profile references",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        },
+        {
+          "id": "E-DESIGN",
+          "role": "design_plans",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 5,
+          "locator": "Design plans and cross-section references",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "FLOODWAY-EVIDENCE",
+      "title": "Floodway analysis and delineation",
+      "authority_type": "Federal regulation",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "44 C.F.R. § 65.7(b)",
+          "locator": "Floodway revision associated with a change to BFEs",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        },
+        {
+          "title": "FEMA MT-2 Requests, Guidance Document No. 106",
+          "locator": "November 2023, § 2.5 on hydraulic analysis, tie-ins and floodways",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_rm-mt-2_requests_guidance_nov_2023.pdf#page=23"
+        }
+      ],
+      "required_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "confirmed_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "hydraulic_report",
+        "floodway_geopackage",
+        "map_metadata",
+        "model_register"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-REPORT",
+          "role": "hydraulic_report",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 3,
+          "locator": "As-built map provenance declaration",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        },
+        {
+          "id": "E-GPKG",
+          "role": "floodway_geopackage",
+          "path": "evidence/bridge_channel.gpkg",
+          "page": null,
+          "locator": "Layer revised_floodway",
+          "sha256": "791ef9f7c45421a6a8f54699b17d8328df7ed7bcd074c97f61952d18609b505f"
+        },
+        {
+          "id": "E-MAP",
+          "role": "map_metadata",
+          "path": "evidence/map_manifest_as_built.json",
+          "page": null,
+          "locator": "run_id for revised_floodway",
+          "sha256": "95511fd047f2b31753cc800eb3ca37420e9d5f09052230b7ef50e20990590192"
+        },
+        {
+          "id": "E-MODELS",
+          "role": "model_register",
+          "path": "evidence/model_register.json",
+          "page": null,
+          "locator": "Declared model plans",
+          "sha256": "b68e57b5308d5d6e0b299c23163fe61667168355b98cdf8d973b9b8567bb96d8"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "FLOODWAY-PUBLIC-NOTICE",
+      "title": "Community floodway notice record",
+      "authority_type": "Federal regulation",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "44 C.F.R. § 65.7(b)",
+          "locator": "Floodway revision associated with a change to BFEs",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        }
+      ],
+      "required_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "confirmed_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "community_floodway_notice"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-NOTICE-COM",
+          "role": "community_floodway_notice",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 7,
+          "locator": "Community floodway notice",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "STATE-FLOODWAY",
+      "title": "State floodway notice and approval",
+      "authority_type": "Federal regulation",
+      "applicability": "does_not_apply",
+      "evidence_status": "unchecked",
+      "sources": [
+        {
+          "title": "44 C.F.R. § 65.7(b)",
+          "locator": "Floodway revision associated with a change to BFEs",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        }
+      ],
+      "required_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true,
+        "state_has_floodway_jurisdiction": true
+      },
+      "confirmed_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true,
+        "state_has_floodway_jurisdiction": false
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "state_notice",
+        "state_approval"
+      ],
+      "missing_roles": [],
+      "evidence": [],
+      "note": "",
+      "next_action": ""
+    },
+    {
+      "id": "CLOMR-ENCROACHMENT",
+      "title": "Conditional encroachment application evidence",
+      "authority_type": "Federal regulation",
+      "applicability": "does_not_apply",
+      "evidence_status": "unchecked",
+      "sources": [
+        {
+          "title": "44 C.F.R. § 65.12",
+          "locator": "Conditional encroachment, ordinance evidence and as-built certification",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        },
+        {
+          "title": "44 C.F.R. § 60.3(d)(3)–(4)",
+          "locator": "Encroachment into an adopted regulatory floodway",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-60/subpart-A/section-60.3"
+        }
+      ],
+      "required_facts": {
+        "request_type": "CLOMR",
+        "adopted_floodway_encroachment": true,
+        "bfe_increase_in_community": true
+      },
+      "confirmed_facts": {
+        "request_type": "LOMR",
+        "adopted_floodway_encroachment": true,
+        "bfe_increase_in_community": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "form_1",
+        "fee_or_exemption",
+        "alternatives",
+        "individual_legal_notice",
+        "no_structure_certification_record"
+      ],
+      "missing_roles": [],
+      "evidence": [],
+      "note": "",
+      "next_action": ""
+    },
+    {
+      "id": "OTHER-COMMUNITY",
+      "title": "Concurrence of another affected community",
+      "authority_type": "Federal regulation",
+      "applicability": "does_not_apply",
+      "evidence_status": "unchecked",
+      "sources": [
+        {
+          "title": "44 C.F.R. § 65.12",
+          "locator": "Conditional encroachment, ordinance evidence and as-built certification",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        }
+      ],
+      "required_facts": {
+        "request_type": "CLOMR",
+        "adopted_floodway_encroachment": true,
+        "bfe_increase_in_community": true,
+        "other_community_impacted": true
+      },
+      "confirmed_facts": {
+        "request_type": "LOMR",
+        "adopted_floodway_encroachment": true,
+        "bfe_increase_in_community": true,
+        "other_community_impacted": false
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "other_community_concurrence"
+      ],
+      "missing_roles": [],
+      "evidence": [],
+      "note": "",
+      "next_action": ""
+    },
+    {
+      "id": "CLOMR-ORDINANCE",
+      "title": "Ordinance evidence before community approval",
+      "authority_type": "Federal regulation",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "44 C.F.R. § 65.12",
+          "locator": "Conditional encroachment, ordinance evidence and as-built certification",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        }
+      ],
+      "required_facts": {
+        "adopted_floodway_encroachment": true,
+        "prior_conditional_approval_verified": true
+      },
+      "confirmed_facts": {
+        "adopted_floodway_encroachment": true,
+        "prior_conditional_approval_verified": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        },
+        {
+          "id": "E-CLOMR",
+          "role": "clomr_mock_letter",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 1,
+          "locator": "Mock conditional letter",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        }
+      ],
+      "expected_roles": [
+        "ordinance_evidence"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-ORD",
+          "role": "ordinance_evidence",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 2,
+          "locator": "Simulated ordinance evidence and transmittal",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "AS-BUILT",
+      "title": "As-built certifications for the follow-up LOMR",
+      "authority_type": "Federal regulation",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "44 C.F.R. § 65.12",
+          "locator": "Conditional encroachment, ordinance evidence and as-built certification",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        },
+        {
+          "title": "44 C.F.R. §§ 65.6(a)(2), 65.6(c)(2), 65.8",
+          "locator": "Revision tie-ins, hydraulic-only physical changes and conditional BFE review",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        }
+      ],
+      "required_facts": {
+        "request_type": "LOMR",
+        "project_completed": true,
+        "adopted_floodway_encroachment": true
+      },
+      "confirmed_facts": {
+        "request_type": "LOMR",
+        "project_completed": true,
+        "adopted_floodway_encroachment": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-ASB",
+          "role": "as_built_certifications",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 3,
+          "locator": "Mock as-built record",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        },
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "as_built_certifications"
+      ],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-ASB",
+          "role": "as_built_certifications",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 3,
+          "locator": "Mock as-built record",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        }
+      ],
+      "note": "Evidence is on file for engineering or administrative review.",
+      "next_action": ""
+    },
+    {
+      "id": "NATIVE-MODELS",
+      "title": "Native hydraulic model input and output files",
+      "authority_type": "Federal regulation",
+      "applicability": "applies",
+      "evidence_status": "missing",
+      "sources": [
+        {
+          "title": "44 C.F.R. § 65.7(b)",
+          "locator": "Floodway revision associated with a change to BFEs",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        },
+        {
+          "title": "FEMA MT-2 Requests, Guidance Document No. 106",
+          "locator": "November 2023, § 2.5 on hydraulic analysis, tie-ins and floodways",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_rm-mt-2_requests_guidance_nov_2023.pdf#page=23"
+        }
+      ],
+      "required_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "confirmed_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "native_hydraulic_models"
+      ],
+      "missing_roles": [
+        "native_hydraulic_models"
+      ],
+      "evidence": [],
+      "note": "Required evidence is absent from this submission inventory.",
+      "next_action": "Obtain the applicable native model plans, inputs, and results for engineering review. The exercise tables and model register do not supply these files."
+    },
+    {
+      "id": "QA-MAP-RUN",
+      "title": "Run named for the same revised floodway layer",
+      "authority_type": "Engineering QA",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "2005 FMA bridge-and-channel case and v0.1 review design",
+          "locator": "Updated manuscript § 8 and v0.1 technical design, hydraulic checks",
+          "url": "https://github.com/AA102020/Abduls_Papers/tree/main/floodplain-map-revision-protocol"
+        },
+        {
+          "title": "FEMA MT-2 Requests, Guidance Document No. 106",
+          "locator": "November 2023, § 2.5 on hydraulic analysis, tie-ins and floodways",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_rm-mt-2_requests_guidance_nov_2023.pdf#page=23"
+        }
+      ],
+      "required_facts": {
+        "floodway_change_requested": true
+      },
+      "confirmed_facts": {
+        "floodway_change_requested": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-REPORT",
+          "role": "hydraulic_report",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 3,
+          "locator": "As-built map provenance declaration",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        },
+        {
+          "id": "E-MAP",
+          "role": "map_metadata",
+          "path": "evidence/map_manifest_as_built.json",
+          "page": null,
+          "locator": "run_id for revised_floodway",
+          "sha256": "95511fd047f2b31753cc800eb3ca37420e9d5f09052230b7ef50e20990590192"
+        }
+      ],
+      "note": "Both records name FW-04 for the revised floodway layer.",
+      "next_action": ""
+    },
+    {
+      "id": "QA-PROFILES",
+      "title": "Matched base-flood water-surface differences",
+      "authority_type": "Engineering QA",
+      "applicability": "applies",
+      "evidence_status": "located",
+      "sources": [
+        {
+          "title": "2005 FMA bridge-and-channel case and v0.1 review design",
+          "locator": "Updated manuscript § 8 and v0.1 technical design, hydraulic checks",
+          "url": "https://github.com/AA102020/Abduls_Papers/tree/main/floodplain-map-revision-protocol"
+        },
+        {
+          "title": "FEMA MT-2 Requests, Guidance Document No. 106",
+          "locator": "November 2023, § 2.5 on hydraulic analysis, tie-ins and floodways",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_rm-mt-2_requests_guidance_nov_2023.pdf#page=23"
+        }
+      ],
+      "required_facts": {
+        "hydraulics_only": true,
+        "water_surface_elevations_revised": true
+      },
+      "confirmed_facts": {
+        "hydraulics_only": true,
+        "water_surface_elevations_revised": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [],
+      "missing_roles": [],
+      "evidence": [
+        {
+          "id": "E-PROFILES",
+          "role": "profile_table",
+          "path": "evidence/profiles_as_built.csv",
+          "page": null,
+          "locator": "Matched post-project exercise profiles",
+          "sha256": "202ff4e4327c0a5265f97b3186c30ec030a0d4716c375d0b0df28e1eb5f4b7f6"
+        }
+      ],
+      "note": "Matched profiles have separately computed project-to-pre-project and project-to-FIS differences.",
+      "next_action": ""
+    }
+  ],
+  "findings": [
+    {
+      "id": "NATIVE-MODELS",
+      "title": "Native hydraulic model input and output files",
+      "authority_type": "Federal regulation",
+      "applicability": "applies",
+      "evidence_status": "missing",
+      "sources": [
+        {
+          "title": "44 C.F.R. § 65.7(b)",
+          "locator": "Floodway revision associated with a change to BFEs",
+          "url": "https://www.ecfr.gov/current/title-44/chapter-I/subchapter-B/part-65"
+        },
+        {
+          "title": "FEMA MT-2 Requests, Guidance Document No. 106",
+          "locator": "November 2023, § 2.5 on hydraulic analysis, tie-ins and floodways",
+          "url": "https://www.fema.gov/sites/default/files/documents/fema_rm-mt-2_requests_guidance_nov_2023.pdf#page=23"
+        }
+      ],
+      "required_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "confirmed_facts": {
+        "bfe_change_requested": true,
+        "floodway_change_requested": true
+      },
+      "trigger_evidence": [
+        {
+          "id": "E-CASE",
+          "role": "case_narrative",
+          "path": "evidence/bridge_channel_packet.pdf",
+          "page": 1,
+          "locator": "Project and flooding source",
+          "sha256": "50f463f99a5d5e421d459a1f05df0f73badafc7878496460ecfe40fa0eed9276"
+        }
+      ],
+      "expected_roles": [
+        "native_hydraulic_models"
+      ],
+      "missing_roles": [
+        "native_hydraulic_models"
+      ],
+      "evidence": [],
+      "note": "Required evidence is absent from this submission inventory.",
+      "next_action": "Obtain the applicable native model plans, inputs, and results for engineering review. The exercise tables and model register do not supply these files."
+    }
+  ],
+  "qa": {
+    "map_provenance": {
+      "layer": "revised_floodway",
+      "report": "FW-04",
+      "map": "FW-04",
+      "terrain_id": "TERRAIN-SYN-01",
+      "references": [
+        {
+          "id": "E-REPORT",
+          "role": "hydraulic_report",
+          "path": "evidence/mock_later_lomr.pdf",
+          "page": 3,
+          "locator": "As-built map provenance declaration",
+          "sha256": "6b17d5651dabf580fc179149d02558f5e39b9e69a4861faf8120e1693e0b7693"
+        },
+        {
+          "id": "E-MAP",
+          "role": "map_metadata",
+          "path": "evidence/map_manifest_as_built.json",
+          "page": null,
+          "locator": "run_id for revised_floodway",
+          "sha256": "95511fd047f2b31753cc800eb3ca37420e9d5f09052230b7ef50e20990590192"
+        }
+      ]
+    },
+    "profiles": [
+      {
+        "section": "XS-U",
+        "location": "upstream limit",
+        "status": "compared",
+        "sources": [
+          {
+            "condition": "effective_fis",
+            "line": 2,
+            "run_id": "FIS-EFF",
+            "datum": "NAVD88",
+            "unit": "ft",
+            "event": "base_flood",
+            "flow_cfs": "2500",
+            "water_surface": "103.00"
+          },
+          {
+            "condition": "pre_project",
+            "line": 3,
+            "run_id": "P-01",
+            "datum": "NAVD88",
+            "unit": "ft",
+            "event": "base_flood",
+            "flow_cfs": "2500",
+            "water_surface": "103.03"
+          },
+          {
+            "condition": "post_project",
+            "line": 4,
+            "run_id": "P-04",
+            "datum": "NAVD88",
+            "unit": "ft",
+            "event": "base_flood",
+            "flow_cfs": "2500",
+            "water_surface": "103.06"
+          }
+        ],
+        "datum": "NAVD88",
+        "project_minus_pre": "0.03",
+        "project_minus_fis": "0.06"
+      },
+      {
+        "section": "XS-B",
+        "location": "bridge",
+        "status": "compared",
+        "sources": [
+          {
+            "condition": "effective_fis",
+            "line": 5,
+            "run_id": "FIS-EFF",
+            "datum": "NAVD88",
+            "unit": "ft",
+            "event": "base_flood",
+            "flow_cfs": "2500",
+            "water_surface": "101.40"
+          },
+          {
+            "condition": "pre_project",
+            "line": 6,
+            "run_id": "P-01",
+            "datum": "NAVD88",
+            "unit": "ft",
+            "event": "base_flood",
+            "flow_cfs": "2500",
+            "water_surface": "101.42"
+          },
+          {
+            "condition": "post_project",
+            "line": 7,
+            "run_id": "P-04",
+            "datum": "NAVD88",
+            "unit": "ft",
+            "event": "base_flood",
+            "flow_cfs": "2500",
+            "water_surface": "101.60"
+          }
+        ],
+        "datum": "NAVD88",
+        "project_minus_pre": "0.18",
+        "project_minus_fis": "0.20"
+      },
+      {
+        "section": "XS-D",
+        "location": "downstream limit",
+        "status": "compared",
+        "sources": [
+          {
+            "condition": "effective_fis",
+            "line": 8,
+            "run_id": "FIS-EFF",
+            "datum": "NAVD88",
+            "unit": "ft",
+            "event": "base_flood",
+            "flow_cfs": "2500",
+            "water_surface": "100.20"
+          },
+          {
+            "condition": "pre_project",
+            "line": 9,
+            "run_id": "P-01",
+            "datum": "NAVD88",
+            "unit": "ft",
+            "event": "base_flood",
+            "flow_cfs": "2500",
+            "water_surface": "100.25"
+          },
+          {
+            "condition": "post_project",
+            "line": 10,
+            "run_id": "P-04",
+            "datum": "NAVD88",
+            "unit": "ft",
+            "event": "base_flood",
+            "flow_cfs": "2500",
+            "water_surface": "100.29"
+          }
+        ],
+        "datum": "NAVD88",
+        "project_minus_pre": "0.04",
+        "project_minus_fis": "0.09"
+      }
+    ]
+  }
+}
