@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE experiments SYSTEM "behaviorspace.dtd">
+<experiments>
+  <experiment name="baseline" repetitions="256" runMetricsEveryStep="false">
+    <setup>set show-network? false
+set run-seed (20261204 + behaviorspace-run-number)
+set horizon-years 4250
+set analysis-generation 100
+set records-limit 160000
+set fatherhood-center 42.514117485143124
+set mean-sons 1.017966766083255
+setup</setup>
+    <go>advance-simulation simulation run-settings run-schedule</go>
+    <exitCondition>table:get simulation "status" != "Running"</exitCondition>
+    <metric>run-seed</metric>
+    <metric>mean-sons</metric>
+    <metric>table:get simulation "status"</metric>
+    <metric>table:get simulation "year"</metric>
+    <metric>table:get simulation "size"</metric>
+    <metric>table:get simulation "max-generation"</metric>
+    <metric>table:get simulation "first-target-year"</metric>
+    <metric>length (census-ids simulation run-settings "Target birth cohort")</metric>
+    <metric>founder-counts-for simulation (census-ids simulation run-settings "Target birth cohort")</metric>
+    <metric>item 1 (ancestry-profile simulation (census-ids simulation run-settings "Target birth cohort"))</metric>
+    <metric>length (census-ids simulation run-settings "All living males")</metric>
+    <metric>founder-counts-for simulation (census-ids simulation run-settings "All living males")</metric>
+    <metric>item 1 (ancestry-profile simulation (census-ids simulation run-settings "All living males"))</metric>
+    <metric>length (census-ids simulation run-settings "Living G to G-2")</metric>
+    <metric>founder-counts-for simulation (census-ids simulation run-settings "Living G to G-2")</metric>
+    <metric>item 1 (ancestry-profile simulation (census-ids simulation run-settings "Living G to G-2"))</metric>
+    <metric>length (census-ids simulation run-settings "Living G to G-3")</metric>
+    <metric>founder-counts-for simulation (census-ids simulation run-settings "Living G to G-3")</metric>
+    <metric>item 1 (ancestry-profile simulation (census-ids simulation run-settings "Living G to G-3"))</metric>
+  </experiment>
+  <experiment name="critical" repetitions="256" runMetricsEveryStep="false">
+    <setup>set show-network? false
+set run-seed (20261204 + behaviorspace-run-number)
+set horizon-years 4250
+set analysis-generation 100
+set records-limit 160000
+set fatherhood-center 42.514117485143124
+set mean-sons 1
+setup</setup>
+    <go>advance-simulation simulation run-settings run-schedule</go>
+    <exitCondition>table:get simulation "status" != "Running"</exitCondition>
+    <metric>run-seed</metric>
+    <metric>mean-sons</metric>
+    <metric>table:get simulation "status"</metric>
+    <metric>table:get simulation "year"</metric>
+    <metric>table:get simulation "size"</metric>
+    <metric>table:get simulation "max-generation"</metric>
+    <metric>table:get simulation "first-target-year"</metric>
+    <metric>length (census-ids simulation run-settings "Target birth cohort")</metric>
+    <metric>founder-counts-for simulation (census-ids simulation run-settings "Target birth cohort")</metric>
+    <metric>item 1 (ancestry-profile simulation (census-ids simulation run-settings "Target birth cohort"))</metric>
+    <metric>length (census-ids simulation run-settings "All living males")</metric>
+    <metric>founder-counts-for simulation (census-ids simulation run-settings "All living males")</metric>
+    <metric>item 1 (ancestry-profile simulation (census-ids simulation run-settings "All living males"))</metric>
+    <metric>length (census-ids simulation run-settings "Living G to G-2")</metric>
+    <metric>founder-counts-for simulation (census-ids simulation run-settings "Living G to G-2")</metric>
+    <metric>item 1 (ancestry-profile simulation (census-ids simulation run-settings "Living G to G-2"))</metric>
+    <metric>length (census-ids simulation run-settings "Living G to G-3")</metric>
+    <metric>founder-counts-for simulation (census-ids simulation run-settings "Living G to G-3")</metric>
+    <metric>item 1 (ancestry-profile simulation (census-ids simulation run-settings "Living G to G-3"))</metric>
+  </experiment>
+</experiments>

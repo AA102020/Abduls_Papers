@@ -26,3 +26,16 @@ A version of this paper was presented at the 2006 ESRI International User Confer
 - [Paper folder](arizona-precipitation-and-groundwater/)
 - [PDF](arizona-precipitation-and-groundwater/Arizona_Precipitation_and_Groundwater_Revised.pdf)
 - [Editable Word document](arizona-precipitation-and-groundwater/Arizona_Precipitation_and_Groundwater_Revised.docx)
+
+## Ancestral Compression in a Closed Patrilineal Population
+
+Abdul A. Ahmed
+
+An age-structured agent-based experiment in NetLogo on the concentration of paternal ancestry across generations.
+
+- [Paper folder](ancestral-compression/)
+- [PDF](ancestral-compression/manuscript/Ancestral_Compression_Paper.pdf)
+- [Editable Word document](ancestral-compression/manuscript/Ancestral_Compression_Paper.docx)
+- [ODD protocol](ancestral-compression/protocol/ODD_Protocol_V501.pdf)
+- [NetLogo V501 model](ancestral-compression/model/Ancestral_Compression_V501.nlogo)
+- [Complete research package](ancestral-compression/Ancestral_Compression_V501_Final.zip)
